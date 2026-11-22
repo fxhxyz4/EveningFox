@@ -12,7 +12,7 @@ animated new tab.
 
 ### Nova — Firefox 157+
 
-![EveningFox Nova preview](./assets/md-neon.png)
+![EveningFox Nova preview](./assets/md-nova.png)
 
 ### Legacy — Classic Firefox / LibreWolf
 
