@@ -152,4 +152,14 @@
 	.top-site-outer .top-site-icon {
 		filter: brightness(0) invert(1) !important;
 	}
+
+	.top-site-outer .context-menu-button {
+		inset-inline-end: calc((100% - var(--size-item-large) * 2) / 2 + 4px) !important;
+		inset-block-start: calc(var(--space-large) + 4px) !important;
+		width: 20px !important;
+		height: 20px !important;
+		background-size: 14px !important;
+		background-color: var(--ef-glass) !important;
+		border-radius: 6px !important;
+	}
 }
