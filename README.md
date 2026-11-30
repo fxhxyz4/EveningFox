@@ -20,7 +20,7 @@ A custom Firefox theme with two styles: **Nova** and **Legacy**
 ## > installation
 
 1. Open `about:config` and set `toolkit.legacyUserProfileCustomizations.stylesheets` to `true`.
-2. Open `about:support` next **Profile Folder** next **Open Folder**.
+2. Open `about:support` _next_ **Profile Folder** _next_ **Open Folder**.
 3. Copy the `chrome` folder from **`nova/`** or **`legacy/`** into your Firefox profile. Choose one edition; back up any existing `chrome`
    folder first.
 4. Fully restart Firefox.

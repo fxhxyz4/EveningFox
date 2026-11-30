@@ -141,8 +141,15 @@
 		box-shadow: 0 0 16px var(--ef-glow) !important;
 	}
 
-	.top-site-outer .title,
-	.top-site-outer .title span {
-		text-shadow: 0 1px 4px rgba(0, 0, 0, 0.75);
+	.top-site-outer .title {
+		display: none !important;
+	}
+
+	.top-site-outer {
+		width: 90px !important;
+	}
+
+	.top-site-outer .top-site-icon {
+		filter: brightness(0) invert(1) !important;
 	}
 }
