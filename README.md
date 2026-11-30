@@ -1,41 +1,35 @@
 # 🦊 EveningFox
 
-A custom Firefox theme with two styles: **Nova** (midnight indigo and lavender) and **Legacy** (soft pink), featuring cyan accents and an
-animated new tab.
+A custom Firefox theme with two styles: **Nova** and **Legacy**
 
 ## > editions
 
-| Edition    | Style                                                 | Compatibility                                                   |
-| ---------- | ----------------------------------------------------- | --------------------------------------------------------------- |
-| **Nova**   | Dark indigo interface, lavender tabs, cyan highlights | Designed for Firefox 157+; also works on older Firefox versions |
-| **Legacy** | Original translucent pink interface                   | Classic Firefox UI and LibreWolf                                |
+| Edition    | Style                                                 | Compatibility             |
+| ---------- | ----------------------------------------------------- | ------------------------- |
+| **Nova**   | Dark indigo interface, lavender tabs, cyan highlights | Designed for Firefox 157+ |
+| **Legacy** | Original translucent pink interface                   | Classic Firefox UI        |
 
-### Nova — Firefox 157+
+### Nova (Firefox 157+)
 
 ![EveningFox Nova preview](./assets/md-nova.png)
 
-### Legacy — Classic Firefox / LibreWolf
+### Legacy (Classic Firefox)
 
 ![EveningFox Legacy preview](./assets/md.png)
 
 ## > installation
 
 1. Open `about:config` and set `toolkit.legacyUserProfileCustomizations.stylesheets` to `true`.
-2. Open `about:support` → **Profile Folder** → **Open Folder**.
+2. Open `about:support` next **Profile Folder** next **Open Folder**.
 3. Copy the `chrome` folder from **`nova/`** or **`legacy/`** into your Firefox profile. Choose one edition; back up any existing `chrome`
    folder first.
 4. Fully restart Firefox.
 
 ## > customize
 
-- **Background:** replace the GIF included with your chosen edition, or update the `background-image: url(...)` path in `userContent.css` to
-  match your own image.
+- **Background:** replace the GIF included with your chosen edition, or change the image path in `userContent.css`:
+  `background-image: url(...)` in Nova, `background: ... url(...)` in Legacy.
 - **Colors:** edit the `--ef-*` variables in `userChrome.css` and `userContent.css`.
-- **Search suggestions:** the address-bar dropdown is hidden intentionally by the `.urlbarView` rule.
-
-## > update
-
-Pull the latest changes and copy your chosen edition's `chrome` folder into the Firefox profile again. Restart Firefox to apply the update.
 
 ## > uninstall
 

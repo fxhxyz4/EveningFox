@@ -17,7 +17,6 @@
 
 */
 
-/* palette */
 :root {
 	--ef-pink: #f1c4d28f;
 	--ef-pink-soft: #f1c4d247;
@@ -30,14 +29,12 @@
 	--toolbarbutton-border-radius: var(--ef-radius) !important;
 }
 
-/* tabs */
-#tabbrowser-tabs:not([movingtab]) > #tabbrowser-arrowscrollbox > .tabbrowser-tab > .tab-stack > .tab-background[multiselected='true'],
-#tabbrowser-tabs:not([movingtab]) > #tabbrowser-arrowscrollbox > .tabbrowser-tab > .tab-stack > .tab-background[selected='true'] {
+#tabbrowser-tabs:not([movingtab]) .tabbrowser-tab:is([selected], [visually-selected], [multiselected]) .tab-background {
 	background-color: var(--ef-pink) !important;
 	border-radius: var(--ef-radius) !important;
 }
 
-.tabbrowser-tab:not([selected], [multiselected]):hover > .tab-stack > .tab-background {
+.tabbrowser-tab:not([selected], [visually-selected], [multiselected]):hover .tab-background {
 	background-color: var(--ef-pink-soft) !important;
 	border-radius: var(--ef-radius) !important;
 }
@@ -47,7 +44,6 @@
 	border: none !important;
 }
 
-/* toolbar */
 #navigator-toolbox {
 	background-color: var(--ef-pink) !important;
 	border: none !important;
@@ -58,7 +54,6 @@
 	display: none !important;
 }
 
-/* address bar: transparent, accent ring only while typing */
 #urlbar,
 #urlbar-background,
 #urlbar-input-container {
@@ -84,7 +79,6 @@
 	display: none !important;
 }
 
-/* context menu */
 #context-searchselect {
 	background-color: var(--ef-select) !important;
 }

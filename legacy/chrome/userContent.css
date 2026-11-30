@@ -17,7 +17,6 @@
 
 */
 
-/* palette, thin accent scrollbars on every page */
 :root {
 	--ef-accent: rgb(0, 225, 255);
 	--ef-pink: #f1c4d2;
@@ -29,7 +28,6 @@
 	scrollbar-color: var(--ef-accent) transparent !important;
 }
 
-/* new tab, home and private window */
 @-moz-document url(about:home), url(about:newtab), url(about:privatebrowsing) {
 	body::before {
 		content: '';
@@ -40,7 +38,7 @@
 		top: 0;
 		left: 0;
 		pointer-events: none;
-		background: no-repeat url(./background/background.gif) center;
+		background: no-repeat url(./background.gif) center;
 		background-size: cover;
 	}
 
@@ -58,7 +56,6 @@
 		background-color: transparent !important;
 	}
 
-	/* frosted glass over the animated background */
 	.search-inner-wrapper,
 	.tile {
 		background-color: var(--ef-glass) !important;
