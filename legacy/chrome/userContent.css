@@ -74,4 +74,33 @@
 	.top-site-outer .title span {
 		text-shadow: 0 1px 4px rgba(0, 0, 0, 0.75);
 	}
+
+	.search-inner-wrapper content-search-handoff-ui {
+		--content-search-handoff-ui-background-color: transparent !important;
+		--content-search-handoff-ui-unfocused-border-color: transparent !important;
+		--content-search-handoff-ui-fakefocus-border-color: transparent !important;
+		--content-search-handoff-ui-fakefocus-box-shadow-inner: transparent !important;
+		--content-search-handoff-ui-fakefocus-box-shadow-outer: transparent !important;
+		--content-search-handoff-ui-border-radius: var(--ef-radius) !important;
+		border-radius: var(--ef-radius) !important;
+	}
+
+	.search-inner-wrapper moz-urlbar[in-page] {
+		--urlbar-background-color: transparent !important;
+		--urlbar-background-color-focus: transparent !important;
+		--urlbar-background-border: none !important;
+		--urlbar-background-border-focused: none !important;
+		--urlbar-background-border-radius: var(--ef-radius) !important;
+		--urlbar-border-radius: var(--ef-radius) !important;
+		--urlbar-background-overhang-open: 0px !important;
+		--urlbar-background-box-shadow-open: none !important;
+		border-radius: var(--ef-radius) !important;
+	}
+
+	.search-inner-wrapper moz-urlbar[in-page] > .urlbar-background {
+		background: transparent !important;
+		border: none !important;
+		box-shadow: none !important;
+		clip-path: none !important;
+	}
 }
